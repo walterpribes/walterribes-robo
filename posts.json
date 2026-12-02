@@ -1263,6 +1263,17 @@
  },
  {
   "date": "2026-12-02",
+  "time": "13:30",
+  "tipo": "reel",
+  "arquivos": [
+   "media/reels/motion/07-trafego-pago-site.mp4"
+  ],
+  "capa": "media/reels/motion/07-trafego-pago-site-capa.jpg",
+  "legenda": "Tráfego pago + site: a dupla que faz o cliente chegar no seu WhatsApp. 🚀\n\n📣 O anúncio leva a sua empresa até as pessoas certas, da sua região.\n🌐 O site mostra quem você é, o que você faz e passa confiança.\n💬 E o cliente chega direto no WhatsApp, pronto pra conversar.\n\n📊 Sem achismo: você acompanha quanto custou cada cliente.\n\nQuer mais clientes esse mês? Me chama no direct que eu te mostro o caminho. 👇\n\n#trafegopago #marketingdigital #criacaodesites #empreendedorismo #pequenasempresas #negocioslocais #gestordetrafego #brasilia",
+  "facebook": false
+ },
+ {
+  "date": "2026-12-02",
   "time": "19:00",
   "tipo": "carrossel",
   "arquivos": [
