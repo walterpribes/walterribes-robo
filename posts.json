@@ -1403,6 +1403,21 @@
   {
     "date": "2026-12-05",
     "time": "07:00",
+    "tipo": "carrossel",
+    "arquivos": [
+      "media/carrosseis/61-chefe-do-instagram-ensinou-o-muse/slide-01.jpg",
+      "media/carrosseis/61-chefe-do-instagram-ensinou-o-muse/slide-02.jpg",
+      "media/carrosseis/61-chefe-do-instagram-ensinou-o-muse/slide-03.jpg",
+      "media/carrosseis/61-chefe-do-instagram-ensinou-o-muse/slide-04.jpg",
+      "media/carrosseis/61-chefe-do-instagram-ensinou-o-muse/slide-05.jpg",
+      "media/carrosseis/61-chefe-do-instagram-ensinou-o-muse/slide-06.jpg"
+    ],
+    "legenda": "O chefe do Instagram, Adam Mosseri, ensinou como usar o Muse, a IA da Meta, pra criar conteúdo 🤖\n\nO Muse já conversa com você direto na DM do Instagram, e dá pra usar ele pra:\n💡 ter dezenas de ideias de posts em segundos\n📊 entender o que funcionou (e o que não funcionou) nos seus posts\n🔥 descobrir o que está em alta no seu nicho\n\nArrasta pro lado e copia os prompts prontos 👉\n\nA liberação está acontecendo aos poucos: se ainda não apareceu pra você, salva esse post pra testar quando chegar.\n\nE lembra: a IA dá a ideia, mas a estratégia ainda é sua. Se quiser transformar isso em clientes, me chama no direct.\n\n📌 Salva e manda pra quem cuida do Instagram da sua empresa.\n\n#instagram #inteligenciaartificial #marketingdigital #socialmedia #pequenasempresas #brasilia",
+    "facebook": false
+  },
+  {
+    "date": "2026-12-05",
+    "time": "07:00",
     "tipo": "post",
     "arquivos": [
       "media/motivacao/motivacao-20.jpg"
