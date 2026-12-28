@@ -26,27 +26,41 @@ def is_video(f):
     return f.lower().endswith((".mp4", ".mov"))
 
 
+def criar_ia(ig_id, p, video, ia):
+    """Cria o container. Com "ia": true no posts.json, pede o rótulo "Informações de IA" (is_ai_generated).
+    Se a Meta recusar só esse campo, publica sem o rótulo e avisa no registro (o rótulo pode ser posto à mão no app)."""
+    if ia:
+        try:
+            return esperar(call("POST", f"{ig_id}/media", **p, is_ai_generated="true")["id"], video=video)
+        except SystemExit as e:
+            if "is_ai_generated" not in str(e):
+                raise
+            print("AVISO: a Meta recusou o rótulo de IA; publicando sem ele. Coloque à mão no app (Editar > Informações de IA).")
+    return esperar(call("POST", f"{ig_id}/media", **p)["id"], video=video)
+
+
 def ig_container(ig_id, item):
     tipo, files = item["tipo"], item["arquivos"]
     legenda = item.get("legenda", "")
+    ia = bool(item.get("ia"))
     if tipo == "reel":
         p = {"media_type": "REELS", "video_url": media_url(files[0]), "caption": legenda, "share_to_feed": "true"}
         if item.get("capa"):
             p["cover_url"] = media_url(item["capa"])
-        return esperar(call("POST", f"{ig_id}/media", **p)["id"], video=True)
+        return criar_ia(ig_id, p, True, ia)
     if tipo == "story":
         f = files[0]
         key = "video_url" if is_video(f) else "image_url"
         return esperar(call("POST", f"{ig_id}/media", media_type="STORIES", **{key: media_url(f)})["id"], video=is_video(f))
     if tipo == "post":
-        return esperar(call("POST", f"{ig_id}/media", image_url=media_url(files[0]), caption=legenda)["id"])
+        return criar_ia(ig_id, {"image_url": media_url(files[0]), "caption": legenda}, False, ia)
     if tipo == "carrossel":
         filhos = []
         for f in files:
             k = "video_url" if is_video(f) else "image_url"
             extra = {"media_type": "VIDEO"} if is_video(f) else {}
             filhos.append(esperar(call("POST", f"{ig_id}/media", is_carousel_item="true", **extra, **{k: media_url(f)})["id"], video=is_video(f)))
-        return esperar(call("POST", f"{ig_id}/media", media_type="CAROUSEL", children=",".join(filhos), caption=legenda)["id"])
+        return criar_ia(ig_id, {"media_type": "CAROUSEL", "children": ",".join(filhos), "caption": legenda}, False, ia)
     raise SystemExit(f"Tipo desconhecido em posts.json: {tipo}")
 
 

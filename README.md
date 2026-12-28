@@ -26,6 +26,7 @@ Dois robôs que rodam sozinhos no GitHub, com o mesmo token da Meta:
 ```
 - `tipo`: `post` (1 foto), `carrossel` (2 a 10 fotos), `reel` (1 vídeo) ou `story` (1 foto ou vídeo).
 - `capa` é opcional e só vale para Reels.
+- `"ia": true` (opcional) publica com o rótulo **Informações de IA** do Instagram (post, carrossel e reel). Use em conteúdo feito com IA, principalmente com voz de IA realista. Se a Meta recusar o rótulo, o robô publica sem ele e avisa no registro.
 
 O robô confere o calendário a cada 15 minutos, das 7h às 23h, e **nunca publica o mesmo post duas vezes**.
 O que já saiu fica registrado em `publicados.json`.
