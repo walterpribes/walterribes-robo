@@ -1866,6 +1866,16 @@
   },
   {
     "date": "2027-01-01",
+    "time": "00:20",
+    "tipo": "story",
+    "arquivos": [
+      "media/stories/feliz-ano-novo-2027.jpg"
+    ],
+    "legenda": "",
+    "facebook": false
+  },
+  {
+    "date": "2027-01-01",
     "time": "07:00",
     "tipo": "story",
     "arquivos": [
