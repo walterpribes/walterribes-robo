@@ -1928,6 +1928,27 @@
     "facebook": false
   },
   {
+    "date": "2027-01-02",
+    "time": "12:00",
+    "tipo": "carrossel",
+    "arquivos": [
+      "media/carrosseis/86-aurora-mundo/slide-01.jpg",
+      "media/carrosseis/86-aurora-mundo/slide-02.jpg",
+      "media/carrosseis/86-aurora-mundo/slide-03.jpg",
+      "media/carrosseis/86-aurora-mundo/slide-04.jpg",
+      "media/carrosseis/86-aurora-mundo/slide-05.jpg",
+      "media/carrosseis/86-aurora-mundo/slide-06.jpg",
+      "media/carrosseis/86-aurora-mundo/slide-07.jpg",
+      "media/carrosseis/86-aurora-mundo/slide-08.jpg",
+      "media/carrosseis/86-aurora-mundo/slide-09.jpg",
+      "media/carrosseis/86-aurora-mundo/slide-10.jpg",
+      "media/carrosseis/86-aurora-mundo/slide-11.jpg"
+    ],
+    "legenda": "O mundo de Aurora explicado 🌌\n\nA guerra de 2027, a fenda no céu, os bichos que mudaram, a água que mata, a marca, os Sedentos e a lenda que a Aurora persegue. Arrasta pro lado e entende de vez o mundo dela.\n\nAurora é um anime original que eu tô criando do zero com inteligência artificial: personagens, cenários, vozes e sons.\n\n📅 Parte 6 sai na terça, ao meio-dia.\n❤️ Tá gostando? Segue o perfil e manda pra mais gente. É isso que ajuda a gente a continuar a série.\n\nQual parte desse mundo você quer ver mais? Comenta 👇\n\n#anime #animebrasileiro #animação #inteligenciaartificial #aurora",
+    "facebook": false,
+    "ia": true
+  },
+  {
     "date": "2027-01-03",
     "time": "07:00",
     "tipo": "story",
